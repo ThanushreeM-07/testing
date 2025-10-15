@@ -124,7 +124,7 @@ __all__ = (
     "HGBlock",
     "HGStem",
     "SPP",
-    "SPPF",
+    "GhostSPPF",
     "C1",
     "C2",
     "C3",
